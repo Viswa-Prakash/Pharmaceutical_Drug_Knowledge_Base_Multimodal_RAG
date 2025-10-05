@@ -1,0 +1,15 @@
+torch
+transformers
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langgraph
+faiss-cpu
+pillow
+python-dotenv
+PyPDF2
+pytesseract
+pdf2image
+streamlit
+numpy
